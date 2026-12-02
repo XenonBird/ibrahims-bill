@@ -33,7 +33,7 @@ const SAMPLE = {
   date: "",
   name: "",
   phone: "+91 ",
-  address: "Boichgachhia, Kushdanga, Amdanga",
+  address: "Baichgachia, Kushdanga, Amdanga",
   method: "UPI",
   items: [{ id: 1, name: "", note: "", qty: 1, rate: 0, fee: false }],
 };

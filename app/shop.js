@@ -14,7 +14,7 @@ export const SHOP = {
     "Exam and job form fill-up",
     "Photo, xerox and printing",
   ],
-  address: ["Boichgchhia, Kushdanga,", "Amdanga, 743126"],
+  address: ["Baichgachia, Kushdanga,", "Amdanga, 743126"],
   phones: ["+91 90732 35015", "+91 84810 00895"],
 };
 
