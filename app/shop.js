@@ -13,6 +13,8 @@ export const SHOP = {
     "Challan and fee payment",
     "Exam and job form fill-up",
     "Photo, xerox and printing",
+    "Mobile and accessories",
+    "Headphone and speakers",
   ],
   address: ["Baichgachia, Kushdanga,", "Amdanga, 743126"],
   phones: ["+91 90732 35015", "+91 84810 00895"],
